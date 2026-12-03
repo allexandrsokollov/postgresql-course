@@ -1,6 +1,6 @@
 # PostgreSQL, PgBouncer, and async SQLAlchemy
 
-A practice-first course that starts with one PostgreSQL server and one query. It builds toward diagnosing connection bottlenecks, replication failures, and recovery incidents. The course contains **16 lessons and 242 exercises** with hints and worked answers.
+A practice-first course that starts with one PostgreSQL server and one query. It builds toward diagnosing connection bottlenecks, replication failures, and recovery incidents. The course contains **16 lessons and 262 exercises** with hints and worked answers.
 
 ## Start here
 
@@ -18,3 +18,5 @@ The HTML is self-contained. Search, diagrams, and exercise links work offline. F
 | 5–8 | Connect from Python, use SQLAlchemy’s async pool, and diagnose PgBouncer queues and backend handoff. |
 | 9–13 | Follow the write-ahead log (WAL), work with physical and logical replication, and practice backup, recovery, and failover. |
 | 14–16 | Read query plans, diagnose saturation, test online changes, and work through recovery incidents. |
+
+The five-lab **Debezium and change data capture (CDC)** track starts in Lesson 11. Practice capturing committed PostgreSQL changes, diagnosing lag, replaying events safely, recovering across failover, and publishing business events with a transactional outbox. The labs explain command-line flags beside the examples.
